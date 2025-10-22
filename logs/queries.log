@@ -1,0 +1,6 @@
+[2025-10-16T18:21:37.270703] SELECT s.id, s.name, sa.location_id, sa.user_id FROM stocks s LEFT JOIN stock_assignments sa ON s.id = sa.stock_id WHERE sa.id IS NULL OR (sa.stock_id IS NOT NULL AND (sa.location_id IS NOT NULL OR sa.user_id IS NOT NULL));
+[2025-10-16T18:22:29.648361] SELECT s.id, s.name, sa.user_id, sa.location_id FROM stocks AS s LEFT JOIN stock_assignments AS sa ON s.id = sa.stock_id WHERE sa.id IS NULL OR (sa.user_id IS NOT NULL AND sa.location_id IS NULL) UNION ALL SELECT s.id, s.name, NULL, l.id FROM stocks AS s LEFT JOIN locations AS l ON s.id = l.id WHERE l.id IS NULL
+[2025-10-22T10:04:18.873245] SELECT * FROM users WHERE created_at >= DATE_SUB(CURRENT_DATE, INTERVAL 1 MONTH) AND email_verified_at IS NOT NULL;
+[2025-10-22T10:04:19.861312] SELECT COUNT(*) FROM jobs WHERE created_at >= DATE_SUB(CURRENT_DATE, INTERVAL 1 MONTH);
+[2025-10-22T10:04:20.850211] SELECT * FROM sessions WHERE created_at >= DATE_SUB(CURRENT_DATE, INTERVAL 1 MONTH);
+[2025-10-22T10:04:22.720056] SELECT * FROM sessions WHERE last_activity >= DATE_SUB(CURRENT_DATE, INTERVAL 1 MONTH);

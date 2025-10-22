@@ -1,0 +1,186 @@
+{
+  "cache": [
+    "key",
+    "value",
+    "expiration"
+  ],
+  "cache_locks": [
+    "key",
+    "owner",
+    "expiration"
+  ],
+  "categories": [
+    "id",
+    "name",
+    "created_by",
+    "created_at",
+    "updated_at"
+  ],
+  "category_stocks": [
+    "id",
+    "stock_id",
+    "category_id",
+    "created_at",
+    "updated_at"
+  ],
+  "failed_jobs": [
+    "id",
+    "uuid",
+    "connection",
+    "queue",
+    "payload",
+    "exception",
+    "failed_at"
+  ],
+  "images": [
+    "id",
+    "image_path",
+    "status",
+    "stock_id",
+    "created_at",
+    "updated_at",
+    "deleted_at"
+  ],
+  "job_batches": [
+    "id",
+    "name",
+    "total_jobs",
+    "pending_jobs",
+    "failed_jobs",
+    "failed_job_ids",
+    "options",
+    "cancelled_at",
+    "created_at",
+    "finished_at"
+  ],
+  "job_cards": [
+    "id",
+    "title",
+    "created_by",
+    "status",
+    "created_at",
+    "updated_at",
+    "deleted_at"
+  ],
+  "job_stock_usages": [
+    "id",
+    "job_card_id",
+    "stock_id",
+    "quantity_used",
+    "used_by",
+    "used_at",
+    "rollback_token",
+    "created_at",
+    "updated_at",
+    "deleted_at"
+  ],
+  "jobs": [
+    "id",
+    "queue",
+    "payload",
+    "attempts",
+    "reserved_at",
+    "available_at",
+    "created_at"
+  ],
+  "locations": [
+    "id",
+    "name",
+    "address",
+    "deleted_at",
+    "created_at",
+    "updated_at"
+  ],
+  "migrations": [
+    "id",
+    "migration",
+    "batch"
+  ],
+  "password_reset_tokens": [
+    "email",
+    "token",
+    "created_at"
+  ],
+  "personal_access_tokens": [
+    "id",
+    "tokenable_type",
+    "tokenable_id",
+    "name",
+    "token",
+    "abilities",
+    "last_used_at",
+    "expires_at",
+    "created_at",
+    "updated_at"
+  ],
+  "sessions": [
+    "id",
+    "user_id",
+    "ip_address",
+    "user_agent",
+    "payload",
+    "last_activity"
+  ],
+  "stock_assignments": [
+    "id",
+    "stock_id",
+    "user_id",
+    "location_id",
+    "quantity",
+    "assigned_at",
+    "created_at",
+    "updated_at"
+  ],
+  "stock_audit": [
+    "id",
+    "user_id",
+    "stock_id",
+    "column",
+    "old_value",
+    "new_value",
+    "created_at",
+    "updated_at"
+  ],
+  "stock_movements": [
+    "id",
+    "stock_id",
+    "action",
+    "quantity",
+    "from_user_id",
+    "to_user_id",
+    "from_location_id",
+    "to_location_id",
+    "performed_by",
+    "created_at",
+    "updated_at"
+  ],
+  "stocks": [
+    "id",
+    "name",
+    "description",
+    "quantity",
+    "price",
+    "deleted_at",
+    "created_at",
+    "updated_at"
+  ],
+  "temp_uploads": [
+    "id",
+    "token",
+    "filename",
+    "disk",
+    "uploaded_at",
+    "created_at",
+    "updated_at"
+  ],
+  "users": [
+    "id",
+    "name",
+    "email",
+    "email_verified_at",
+    "password",
+    "remember_token",
+    "created_at",
+    "updated_at"
+  ]
+}

@@ -1,0 +1,5 @@
+# This directory will contain all logs for audit and debugging.
+# Log files will be created by the backend.
+# This directory will contain all saved reports.
+# Reports are stored as text files, e.g., {id}.txt
+

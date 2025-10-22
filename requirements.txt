@@ -1,0 +1,12 @@
+fastapi
+sqlalchemy
+mysqlclient
+python-dotenv
+httpx
+pymysql
+uvicorn
+pytest
+langchain
+langchain-community
+langchain-core
+langchain-openai
